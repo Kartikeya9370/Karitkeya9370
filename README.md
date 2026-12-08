@@ -4,11 +4,15 @@ I build practical projects across applied AI, NLP, and data engineering, with a 
 
 ## Selected projects
 
-- [Deepfake Detection System](https://github.com/Kartikeya9370/deepfake-detection-system) — Compare a custom CNN with ResNet18, VGG16, and Vision Transformer models for real-versus-fake image classification; includes an interactive demo.
-- [Earnings Call Sentiment Analysis](https://github.com/Kartikeya9370/earnings-call-sentiment-analysis) — Compare finance-specific dictionary methods with FinBERT on earnings-call transcripts and study their relationship to post-call returns.
-- [OpenAlex Research Papers ETL](https://github.com/Kartikeya9370/openalex-research-papers-etl) — Extract renewable-energy paper metadata from OpenAlex, transform it with Python and pandas, and load and validate it in SQLite.
-- [Meeting Magic Notes](https://github.com/Kartikeya9370/meeting-magic-notes-73) — A meeting-notes web app built with React, TypeScript, and Supabase.
-- [Contact Book CLI and Web App](https://github.com/Kartikeya9370/Shaha_Gupta_Gaba_CLI) — Manage contacts from a Python CLI or a Flask REST API and browser interface, sharing a JSON data store.
+- [Deepfake Detection System](https://github.com/Kartikeya9370/deepfake-detection-system) — **Outcome:** A reproducible image-classification workflow compares a SmallCNN with ResNet18, VGG16, and Vision Transformer models. **Stack:** Python, PyTorch, TorchVision, KaggleHub, Jupyter.
+- [Earnings Call Sentiment Analysis](https://github.com/Kartikeya9370/earnings-call-sentiment-analysis) — **Outcome:** An end-to-end notebook compares dictionary and FinBERT sentiment, then models its relationship to post-call abnormal returns. **Stack:** Python, pandas, FinBERT, statsmodels, Jupyter.
+- [OpenAlex Research Papers ETL](https://github.com/Kartikeya9370/openalex-research-papers-etl) — **Outcome:** A pipeline turns renewable-energy paper records into a cleaned, validated SQLite dataset. **Stack:** Python, requests, pandas, OpenAlex API, SQLite, SQL.
+- [Meeting Magic Notes](https://github.com/Kartikeya9370/meeting-magic-notes-73) — **Outcome:** A web app captures and manages meeting notes with Supabase-backed data. **Stack:** React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Supabase.
+- [Contact Book CLI and Web App](https://github.com/Kartikeya9370/Shaha_Gupta_Gaba_CLI) — **Outcome:** Contact records can be managed through a CLI, Flask REST API, and browser interface using a shared JSON store. **Stack:** Python, Flask, JSON, HTML, CSS, JavaScript.
+
+## Currently building
+
+Hardening JSON persistence and API error handling for the [Contact Book CLI and Web App](https://github.com/Kartikeya9370/Shaha_Gupta_Gaba_CLI).
 
 ## Skills and tools
 
