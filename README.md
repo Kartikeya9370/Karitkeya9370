@@ -21,3 +21,16 @@ Python · TypeScript · React · Flask · PyTorch · NLP and transformers · pan
 ## Find me
 
 [LinkedIn](https://www.linkedin.com/in/kartikeya-shaha-731a4123a/) · [GitHub](https://github.com/Kartikeya9370)
+
+## Next sprint milestones
+
+One upcoming objective for each of the six project repositories:
+
+| Project | Next milestone |
+| --- | --- |
+| [Contact Book CLI and Web App](https://github.com/Kartikeya9370/Shaha_Gupta_Gaba_CLI) | **20 Dec · Day 25:** Improve web accessibility and responsive behavior. |
+| [Meeting Magic Notes](https://github.com/Kartikeya9370/meeting-magic-notes-73) | **21 Dec · Day 26:** Build meeting-history search with empty, loading, and error states. |
+| [Deepfake Detection System](https://github.com/Kartikeya9370/deepfake-detection-system) | **22 Dec · Day 27:** Add experiment artifacts and fixed random seeds. |
+| [Earnings Call Sentiment Analysis](https://github.com/Kartikeya9370/earnings-call-sentiment-analysis) | **23 Dec · Day 28:** Add configuration for remote URLs, model parameters, and outputs. |
+| [OpenAlex Research Papers ETL](https://github.com/Kartikeya9370/openalex-research-papers-etl) | **24 Dec · Day 29:** Add GitHub Actions for formatting, tests, and dependency installation. |
+| [GitHub Portfolio](https://github.com/Kartikeya9370/Karitkeya9370) | **25 Dec · Day 30:** Complete portfolio QA across the repositories and draft PRs; publish the final wrap-up checklist. |
