@@ -12,7 +12,13 @@ I build practical projects across applied AI, NLP, and data engineering, with a 
 
 ## Currently building
 
-Hardening JSON persistence and API error handling for the [Contact Book CLI and Web App](https://github.com/Kartikeya9370/Shaha_Gupta_Gaba_CLI).
+Improving this profile with GitHub activity details and reliable fallbacks.
+
+## GitHub activity
+
+![GitHub stats card; if it is unavailable, use the activity links below.](https://github-readme-stats.vercel.app/api?username=Kartikeya9370&show_icons=true&hide_title=true&cache_seconds=86400)
+
+The stats card is served by a third party and may be unavailable. Static fallback: [contributions](https://github.com/Kartikeya9370?tab=overview) · [repositories](https://github.com/Kartikeya9370?tab=repositories) · [recent activity](https://github.com/Kartikeya9370?tab=activity).
 
 ## Skills and tools
 
