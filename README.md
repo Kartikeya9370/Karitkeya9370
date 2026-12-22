@@ -4,15 +4,15 @@ I build practical projects across applied AI, NLP, and data engineering, with a 
 
 ## Selected projects
 
-- [Deepfake Detection System](https://github.com/Kartikeya9370/deepfake-detection-system) — **Outcome:** A reproducible image-classification workflow compares a SmallCNN with ResNet18, VGG16, and Vision Transformer models. **Stack:** Python, PyTorch, TorchVision, KaggleHub, Jupyter.
-- [Earnings Call Sentiment Analysis](https://github.com/Kartikeya9370/earnings-call-sentiment-analysis) — **Outcome:** An end-to-end notebook compares dictionary and FinBERT sentiment, then models its relationship to post-call abnormal returns. **Stack:** Python, pandas, FinBERT, statsmodels, Jupyter.
-- [OpenAlex Research Papers ETL](https://github.com/Kartikeya9370/openalex-research-papers-etl) — **Outcome:** A pipeline turns renewable-energy paper records into a cleaned, validated SQLite dataset. **Stack:** Python, requests, pandas, OpenAlex API, SQLite, SQL.
-- [Meeting Magic Notes](https://github.com/Kartikeya9370/meeting-magic-notes-73) — **Outcome:** A web app captures and manages meeting notes with Supabase-backed data. **Stack:** React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Supabase.
-- [Contact Book CLI and Web App](https://github.com/Kartikeya9370/Shaha_Gupta_Gaba_CLI) — **Outcome:** Contact records can be managed through a CLI, Flask REST API, and browser interface using a shared JSON store. **Stack:** Python, Flask, JSON, HTML, CSS, JavaScript.
+- [Deepfake Detection System](https://github.com/Kartikeya9370/deepfake-detection-system) — **Outcome:** On 57,071 images, pretrained ResNet18, VGG16 and ViT reach 0.996–0.999 validation accuracy against 0.893 for a CNN trained from scratch; ships with a model card and a tested inference CLI. **Stack:** Python, PyTorch, torchvision, timm, KaggleHub.
+- [Earnings Call Sentiment Analysis](https://github.com/Kartikeya9370/earnings-call-sentiment-analysis) — **Outcome:** Across 2,877 earnings calls, full-call tone best explains abnormal returns; a small custom dictionary (t = 6.66) nearly matches FinBERT (t = 6.78). **Stack:** Python, pandas, FinBERT, statsmodels.
+- [OpenAlex Research Papers ETL](https://github.com/Kartikeya9370/openalex-research-papers-etl) — **Outcome:** Extract → transform → quality gates → idempotent SQLite upsert, with retries, structured logs and 32 offline tests in CI. **Stack:** Python, requests, pandas, OpenAlex API, SQLite, SQL.
+- **Meeting Magic Notes** (private repository, walkthrough on request) — **Outcome:** Record or upload a meeting, then get a transcript, an AI summary and answers to questions about it, with Supabase auth, storage and edge functions. **Stack:** React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Supabase.
+- [Contact Book CLI and Web App](https://github.com/Kartikeya9370/Shaha_Gupta_Gaba_CLI) — **Outcome:** A Python CLI, a Flask REST API with an OpenAPI 3.1 contract and an accessible web UI share one JSON store with atomic writes; 47 tests in CI. **Stack:** Python, Flask, JSON, HTML, CSS, JavaScript.
 
 ## Currently building
 
-Improving this profile with GitHub activity details and reliable fallbacks.
+Wrapping up a 30-day portfolio sprint: tests, CI and documentation across all five projects.
 
 ## GitHub activity
 
